@@ -1,0 +1,77 @@
+
+django template
+backend + frontend
+
+
+drf API
+backend
+
+frontend
+vuejs, react, angular
+
+mobile
+flutter, android, kotlin, swift
+
+desktop
+C#, C, flutter, Java
+
+
+
+https method
+
+get         - malumot olish
+post        - malumot yaratish yoki yuborish uchun
+put         - malumot ozgartirish uchun (hammasini ozgartishga)
+patch       - malumot ozgartirish uchun (1 2 fieldni ozgartirishga)
+delete      - malumot ochirish uchun
+options
+head
+
+
+
+http status code
+2xx Success
+200 - OK
+201 - Created
+204 - No Content
+
+3xx - redirect
+
+4xx - Client Error
+400 - Bad request
+401 - authorization
+403 - no permission
+404 - No found
+405 - method not allowed
+
+/api/products GET
+
+
+5xx - Server Error
+502
+
+
+
+
+
+path param
+query param ?
+
+/comments?postId=1
+/posts/1/comments
+
+
+GET	    /posts
+GET	    /posts/1
+GET	    /posts/1/comments
+GET	    /comments?postId=1
+POST	/posts
+PUT	    /posts/1
+PATCH	/posts/1
+DELETE	/posts/1
+
+
+http request
+
+
+
